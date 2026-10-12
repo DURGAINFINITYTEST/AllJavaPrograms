@@ -6,6 +6,8 @@ public class Encapsulation {
 	private String accountHolderName;
 	private double balance;
 
+// Learning Git branch workflow
+
 	public void deposit(double amount) {
 		// Code to deposit the specified amount into the account
 	}
